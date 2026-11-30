@@ -501,25 +501,6 @@ footer small{
   }
 }
 
-@media(max-width:700px){
-  .nav{
-    flex-direction:column;
-  }
-
-  .menu{
-    justify-content:center;
-  }
-
-  .grelha,
-  .recursos-grid,
-  .contactos-grid{
-    grid-template-columns:1fr;
-  }
-
-  .hero-grid{
-    padding-top:45px;
-  }
-
   .footer-conteudo{
     flex-direction:column;
     text-align:center;
@@ -566,6 +547,239 @@ footer small{
   border-radius:50%;
   font-family:Georgia,serif;
   font-size:12px;
+}
+  /* MOBILE - PAGINA PEDRO */
+@media(max-width:700px){
+
+  body{
+    overflow-x:hidden;
+  }
+
+  /* CABECALHO */
+
+  .nav{
+    padding:10px 16px;
+    gap:10px;
+  }
+
+  .logo-menu{
+    width:115px;
+  }
+
+  .menu{
+    width:100%;
+    justify-content:center;
+    gap:7px 12px;
+  }
+
+  .menu a{
+    font-size:10px;
+    letter-spacing:.8px;
+  }
+
+  /* APRESENTACAO */
+
+  .hero-grid{
+    min-height:auto;
+    padding:35px 20px 45px;
+    grid-template-columns:1fr;
+    gap:30px;
+    text-align:center;
+  }
+
+  .retrato{
+    width:100%;
+    max-width:310px;
+    margin:0 auto;
+  }
+
+  .retrato img{
+    width:100%;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    object-position:center;
+  }
+
+  .area{
+    font-size:10px;
+    letter-spacing:2px;
+    margin-bottom:8px;
+  }
+
+  .apresentacao h1{
+    font-size:40px;
+    line-height:1.05;
+  }
+
+  .separador{
+    margin:18px auto;
+  }
+
+  .destaque{
+    font-size:20px;
+    margin-bottom:12px;
+  }
+
+  .introducao{
+    max-width:390px;
+    margin:0 auto;
+    font-size:15px;
+    line-height:1.6;
+  }
+
+  /* INSTAGRAM */
+
+  .social-profissional{
+    justify-content:center;
+    margin-top:14px;
+  }
+
+  /* WHATSAPP */
+
+  .acoes{
+    width:100%;
+    max-width:340px;
+    margin:24px auto 0;
+    flex-direction:column;
+    align-items:stretch;
+    gap:10px;
+  }
+
+  .acoes .botao{
+    width:100%;
+    text-align:center;
+  }
+
+  /* SOBRE */
+
+  .sobre{
+    padding:50px 20px;
+  }
+
+  .titulo-seccao{
+    font-size:30px;
+  }
+
+  .sobre p{
+    font-size:15px;
+  }
+
+  /* SERVICOS */
+
+  .servicos{
+    padding:50px 18px;
+  }
+
+  .grelha{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:16px;
+    margin-top:30px;
+  }
+
+  .grelha .cartao,
+  .grelha .cartao:nth-child(4),
+  .grelha .cartao:nth-child(5){
+    grid-column:auto;
+  }
+
+  .cartao{
+    width:100%;
+    min-height:auto;
+    padding:24px 20px;
+  }
+
+  .icone{
+    width:50px;
+    height:50px;
+    font-size:20px;
+    margin-bottom:14px;
+  }
+
+  .cartao h3{
+    font-size:21px;
+    margin-bottom:8px;
+  }
+
+  .cartao p{
+    font-size:14px;
+  }
+
+  /* RECURSOS */
+
+  .recursos{
+    padding:50px 18px;
+  }
+
+  .recursos-grid{
+    grid-template-columns:1fr;
+    gap:15px;
+  }
+
+  .recurso{
+    padding:22px 18px;
+  }
+
+  /* CONTACTOS */
+
+  .contacto{
+    padding:50px 20px;
+  }
+
+  .contactos-grid{
+    grid-template-columns:1fr;
+    gap:12px;
+  }
+
+  /* NOTA */
+
+  .aviso{
+    width:auto;
+    max-width:none;
+    margin:60px 18px 40px;
+    padding:14px 16px;
+    font-size:12px;
+  }
+
+  /* FRASE FINAL, SE EXISTIR */
+
+  .frase-final{
+    margin:40px 18px 30px;
+    gap:10px;
+  }
+
+  .frase-final span{
+    width:25px;
+  }
+
+  .frase-final p{
+    font-size:16px;
+  }
+
+  /* RODAPE */
+
+  footer{
+    padding:20px 18px 12px;
+  }
+
+  .footer-conteudo{
+    flex-direction:column;
+    text-align:center;
+    gap:12px;
+  }
+
+  .footer-logo{
+    width:110px;
+  }
+
+  .footer-frase{
+    font-size:15px;
+  }
+
+  footer small{
+    margin-top:14px;
+    font-size:11px;
+  }
 }
 </style>
 </head>
