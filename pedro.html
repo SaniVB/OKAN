@@ -268,6 +268,7 @@ header{
   padding:80px 5%;
 }
 
+/* 1. ORGANIZAÇÃO DA GRELHA */
 .grelha{
   margin-top:45px;
   display:grid;
@@ -275,6 +276,7 @@ header{
   gap:20px;
 }
 
+/* 2. POSICIONAMENTO DOS CARTÕES */
 .grelha .cartao{
   grid-column:span 2;
 }
@@ -285,8 +287,9 @@ header{
 
 .grelha .cartao:nth-child(5){
   grid-column:4 / span 2;
-}}
+}
 
+/* 3. ASPETO DOS CARTÕES */
 .cartao{
   background:var(--branco);
   border:1px solid rgba(200,165,101,.38);
@@ -420,7 +423,7 @@ header{
 
 .aviso{
   max-width:900px;
-  margin:0 auto 50px;
+  margin:55 auto 50px;
   padding:18px 22px;
   border-left:3px solid var(--ouro);
   background:rgba(200,165,101,.10);
