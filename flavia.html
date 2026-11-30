@@ -271,8 +271,16 @@ header{
 .grelha{
   margin-top:45px;
   display:grid;
-  grid-template-columns:repeat(3,1fr);
+  grid-template-columns:repeat(6,1fr);
   gap:20px;
+}
+
+.grelha .cartao{
+  grid-column:span 2;
+}
+
+.grelha .cartao:nth-child(4){
+  grid-column:3 / span 2;
 }
 
 .cartao{
@@ -464,7 +472,10 @@ footer small{
     gap:45px;
     text-align:center;
   }
-
+.grelha .cartao,
+.grelha .cartao:nth-child(4){
+  grid-column:auto;
+}
   .retrato{
     max-width:420px;
     margin:auto;
