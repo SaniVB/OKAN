@@ -339,43 +339,206 @@ footer small{
 
 /* RESPONSIVO */
 
+/* MOBILE - PAGINA PARCERIAS */
 @media(max-width:800px){
 
+  body{
+    overflow-x:hidden;
+  }
+
+  /* CABECALHO */
+
   .nav{
+    padding:10px 16px;
+    gap:10px;
     flex-direction:column;
   }
 
+  .logo-menu{
+    width:115px;
+  }
+
   .menu{
+    width:100%;
     justify-content:center;
+    gap:8px 12px;
+  }
+
+  .menu a{
+    font-size:10px;
+    letter-spacing:.8px;
+  }
+
+  /* HERO */
+
+  .hero{
+    padding:42px 18px 38px;
+  }
+
+  .hero-label{
+    font-size:10px;
+    letter-spacing:2px;
+  }
+
+  .hero h1{
+    font-size:40px;
+    margin-top:6px;
+  }
+
+  .hero-frase{
+    font-size:17px;
+    line-height:1.4;
+    padding:0 12px;
+  }
+
+  /* INTRODUCAO */
+
+  .introducao{
+    padding:38px 20px;
+  }
+
+  .introducao p{
+    font-size:14px;
+    line-height:1.6;
+  }
+
+  /* PARCEIROS */
+
+  .parceiros{
+    padding:45px 16px 55px;
+  }
+
+  .parceiros h2{
+    font-size:29px;
   }
 
   .grelha{
     grid-template-columns:1fr;
+    gap:20px;
+    margin-top:30px;
   }
 
+  .parceiro{
+    width:100%;
+    padding:10px;
+  }
+
+  /* LOGOTIPOS */
+
   .imagem{
-    height:320px;
+    height:250px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#f3eddf;
+  }
+
+  .imagem img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    object-position:center;
+    padding:12px;
+  }
+
+  /* TEXTO DOS CARTOES */
+
+  .conteudo{
+    padding:20px 15px 16px;
+  }
+
+  .conteudo h3{
+    font-size:25px;
+  }
+
+  .assinatura{
+    font-size:15px;
+    margin:6px 0 12px;
+  }
+
+  .descricao{
+    font-size:14px;
+    margin-bottom:20px;
+  }
+
+  .botao{
+    width:100%;
+    text-align:center;
+    padding:12px 14px;
+  }
+
+  /* VISAO */
+
+  .missao{
+    padding:45px 20px;
+  }
+
+  .missao h2{
+    font-size:28px;
+  }
+
+  .missao blockquote{
+    font-size:17px;
+    line-height:1.5;
+  }
+
+  /* CONTACTOS */
+
+  .contacto{
+    padding:45px 20px;
+  }
+
+  .contacto h2{
+    font-size:28px;
+  }
+
+  .contacto p{
+    font-size:14px;
+  }
+
+  /* RODAPE */
+
+  footer{
+    padding:20px 18px 12px;
   }
 
   .footer{
     flex-direction:column;
     text-align:center;
+    gap:12px;
+  }
+
+  .footer-logo{
+    width:110px;
+  }
+
+  .footer-frase{
+    font-size:15px;
+  }
+
+  footer small{
+    margin-top:14px;
+    font-size:11px;
   }
 }
 
 @media(max-width:480px){
 
   .hero{
-    padding:45px 20px;
+    padding:35px 16px;
+  }
+
+  .hero h1{
+    font-size:36px;
   }
 
   .imagem{
-    height:270px;
+    height:220px;
   }
 
   .parceiros{
-    padding-left:18px;
-    padding-right:18px;
+    padding-left:14px;
+    padding-right:14px;
   }
 }
 
