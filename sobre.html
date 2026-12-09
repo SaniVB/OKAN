@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description"
+content="Conheça o Portal OKAN, a nossa missão, visão, valores e profissionais dedicados ao desenvolvimento humano integral.">
+
+<title>Sobre Nós | OKAN</title>
+
+<style>
+
+/* CORES OKAN */
+
+:root{
+  --verde:#073f3b;
+  --verde-escuro:#052f2c;
+  --ouro:#c8a565;
+  --ouro-claro:#e1ca92;
+  --creme:#f8f4e9;
+  --branco:#fffdf7;
+  --texto:#173f3b;
+  --cinza:#62736f;
+}
+
+/* BASE */
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--creme);
+  color:var(--texto);
+  line-height:1.6;
+}
+
+img{
+  max-width:100%;
+}
+
+/* CABECALHO */
+
+header{
+  background:var(--branco);
+  border-bottom:1px solid rgba(200,165,101,.35);
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.nav{
+  max-width:1200px;
+  margin:auto;
+  padding:12px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:25px;
+}
+
+.logo-menu{
+  width:135px;
+  height:auto;
+  display:block;
+}
+
+.menu{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:22px;
+  flex-wrap:wrap;
+}
+
+.menu a{
+  color:var(--verde);
+  text-decoration:none;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:1.3px;
+}
+
+.menu a:hover{
+  color:var(--ouro);
+}
+
+.voltar{
+  border:1px solid var(--ouro);
+  border-radius:30px;
+  padding:10px 18px;
+}
+
+/* HERO */
+
+.hero{
+  text-align:center;
+  padding:60px 20px 55px;
+  background:linear-gradient(
+    135deg,
+    var(--branco),
+    var(--creme)
+  );
+  border-bottom:1px solid rgba(200,165,101,.20);
+}
+
+.hero-label{
+  color:var(--ouro);
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font-size:12px;
+  font-weight:bold;
+}
+
+.hero h1{
+  font:normal clamp(42px,6vw,65px) Georgia,serif;
+  color:var(--verde);
+  margin-top:10px;
+}
+
+.linha{
+  width:55px;
+  height:2px;
+  background:var(--ouro);
+  margin:20px auto;
+}
+
+.hero-frase{
+  max-width:750px;
+  margin:auto;
+  font:italic 21px Georgia,serif;
+  color:var(--verde);
+}
+
+/* QUEM SOMOS */
+
+.quem-somos{
+  padding:70px 20px;
+  background:var(--branco);
+}
+
+.conteudo-central{
+  max-width:900px;
+  margin:auto;
+  text-align:center;
+}
+
+.titulo{
+  font:normal clamp(30px,4vw,40px) Georgia,serif;
+  color:var(--verde);
+  text-align:center;
+}
+
+.quem-somos p{
+  margin:0 auto 18px;
+  color:var(--cinza);
+  font-size:16px;
+  max-width:800px;
+}
+
+/* MISSAO E VISAO */
+
+.missao-visao{
+  max-width:1100px;
+  margin:auto;
+  padding:75px 5%;
+}
+
+.grelha-dupla{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+}
+
+.cartao{
+  background:var(--branco);
+  border:1px solid rgba(200,165,101,.38);
+  border-radius:20px;
+  padding:35px 30px;
+  box-shadow:0 8px 25px rgba(7,63,59,.06);
+}
+
+.cartao h3{
+  font:normal 28px Georgia,serif;
+  color:var(--verde);
+  margin-bottom:15px;
+  text-align:center;
+}
+
+.cartao p{
+  color:var(--cinza);
+  font-size:15px;
+  text-align:center;
+}
+
+/* VALORES */
+
+.valores{
+  background:var(--branco);
+  padding:75px 5%;
+}
+
+.valores-conteudo{
+  max-width:1150px;
+  margin:auto;
+}
+
+.grelha-valores{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+  margin-top:40px;
+}
+
+.valor{
+  background:var(--creme);
+  border:1px solid rgba(200,165,101,.38);
+  border-radius:18px;
+  padding:30px 22px;
+  text-align:center;
+}
+
+.valor-numero{
+  width:55px;
+  height:55px;
+  border:1px solid var(--ouro);
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:0 auto 20px;
+  color:var(--ouro);
+  font:normal 22px Georgia,serif;
+}
+
+.valor h3{
+  font:normal 23px Georgia,serif;
+  color:var(--verde);
+  margin-bottom:12px;
+}
+
+.valor p{
+  color:var(--cinza);
+  font-size:14px;
+}
+
+/* PROFISSIONAIS */
+
+.profissionais{
+  padding:75px 5%;
+}
+
+.profissionais-conteudo{
+  max-width:1100px;
+  margin:auto;
+  text-align:center;
+}
+
+.profissionais-intro{
+  max-width:700px;
+  margin:0 auto 35px;
+  color:var(--cinza);
+}
+
+.grelha-profissionais{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+  margin-bottom:35px;
+}
+
+.profissional{
+  background:var(--branco);
+  border:1px solid rgba(200,165,101,.38);
+  border-radius:18px;
+  padding:12px;
+  box-shadow:0 8px 25px rgba(7,63,59,.05);
+}
+
+.profissional img{
+  display:block;
+  width:100%;
+  height:210px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:12px;
+}
+
+.profissional h3{
+  font:normal 24px Georgia,serif;
+  color:var(--verde);
+  margin:18px 0 8px;
+}
+
+.profissional p{
+  font-size:14px;
+  color:var(--cinza);
+  padding:0 12px 18px;
+}
+
+/* BOTAO */
+
+.botao{
+  display:inline-block;
+  background:var(--verde);
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+  padding:13px 25px;
+  font-size:11px;
+  letter-spacing:1.4px;
+  text-transform:uppercase;
+  transition:.25s;
+}
+
+.botao:hover{
+  background:var(--ouro);
+  color:var(--verde-escuro);
+}
+
+/* PARCERIAS */
+
+.parcerias{
+  background:var(--verde);
+  color:white;
+  text-align:center;
+  padding:65px 20px;
+}
+
+.parcerias h2{
+  font:normal 36px Georgia,serif;
+  color:var(--ouro-claro);
+}
+
+.parcerias p{
+  max-width:700px;
+  margin:15px auto 25px;
+  color:rgba(255,255,255,.80);
+}
+
+.parcerias .botao{
+  border:1px solid var(--ouro);
+}
+
+/* FRASE FINAL */
+
+.frase-final{
+  text-align:center;
+  padding:65px 20px;
+  background:var(--branco);
+}
+
+.frase-final blockquote{
+  max-width:900px;
+  margin:auto;
+  color:var(--verde);
+  font:italic 25px Georgia,serif;
+}
+
+/* RODAPE */
+
+footer{
+  background:linear-gradient(
+    135deg,
+    var(--verde-escuro),
+    var(--verde)
+  );
+  color:white;
+  border-top:2px solid var(--ouro);
+  padding:22px 6% 14px;
+}
+
+.footer{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:25px;
+}
+
+.footer-logo{
+  font:normal 30px Georgia,serif;
+  letter-spacing:6px;
+}
+
+.footer-frase{
+  font:italic 16px Georgia,serif;
+  color:var(--ouro-claro);
+}
+
+footer small{
+  display:block;
+  text-align:center;
+  margin-top:14px;
+  font-size:11px;
+  color:rgba(255,255,255,.65);
+}
+
+/* TABLET */
+
+@media(max-width:900px){
+
+  .grelha-valores{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .grelha-profissionais{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+/* TELEMOVEL */
+
+@media(max-width:700px){
+
+  body{
+    overflow-x:hidden;
+  }
+
+  .nav{
+    flex-direction:column;
+    padding:12px 16px;
+    gap:12px;
+  }
+
+  .logo-menu{
+    width:115px;
+  }
+
+  .menu{
+    width:100%;
+    justify-content:center;
+    gap:10px 15px;
+  }
+
+  .menu a{
+    font-size:10px;
+  }
+
+  .hero{
+    padding:45px 20px;
+  }
+
+  .hero h1{
+    font-size:42px;
+  }
+
+  .hero-frase{
+    font-size:18px;
+  }
+
+  .quem-somos{
+    padding:50px 20px;
+  }
+
+  .missao-visao{
+    padding:50px 18px;
+  }
+
+  .grelha-dupla{
+    grid-template-columns:1fr;
+  }
+
+  .valores{
+    padding:50px 18px;
+  }
+
+  .grelha-valores{
+    grid-template-columns:1fr;
+  }
+
+  .profissionais{
+    padding:50px 18px;
+  }
+
+  .grelha-profissionais{
+    grid-template-columns:1fr;
+  }
+
+  .profissional img{
+    height:230px;
+  }
+
+  .parcerias{
+    padding:50px 20px;
+  }
+
+  .parcerias h2{
+    font-size:30px;
+  }
+
+  .frase-final{
+    padding:45px 20px;
+  }
+
+  .frase-final blockquote{
+    font-size:20px;
+  }
+
+  .footer{
+    flex-direction:column;
+    text-align:center;
+    gap:12px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- CABECALHO -->
+
+<header>
+
+<div class="nav">
+
+<a href="index.html">
+<img
+src="./logo-okan.png"
+alt="OKAN - Desenvolvimento Humano Integral"
+class="logo-menu">
+</a>
+
+<nav class="menu">
+
+<a href="index.html">Início</a>
+<a href="#quem-somos">Quem Somos</a>
+<a href="#missao">Missão e Visão</a>
+<a href="#valores">Valores</a>
+<a href="#profissionais">Profissionais</a>
+
+<a href="index.html" class="voltar">
+Voltar ao Portal
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<p class="hero-label">
+OKAN · DESENVOLVIMENTO HUMANO INTEGRAL
+</p>
+
+<h1>Sobre Nós</h1>
+
+<div class="linha"></div>
+
+<p class="hero-frase">
+Pessoas. Conhecimento. Resultados.
+Um futuro mais humano.
+</p>
+
+</section>
+
+<!-- QUEM SOMOS -->
+
+<section class="quem-somos" id="quem-somos">
+
+<div class="conteudo-central">
+
+<h2 class="titulo">Quem Somos</h2>
+
+<div class="linha"></div>
+
+<p>
+O OKAN nasce da vontade de criar um espaço de encontro
+entre pessoas, conhecimento e desenvolvimento humano.
+</p>
+
+<p>
+Reunimos diferentes profissionais e abordagens,
+promovendo o autoconhecimento, o bem-estar
+e o crescimento pessoal.
+</p>
+
+<p>
+Acreditamos que cada pessoa tem o seu próprio percurso
+e que o desenvolvimento humano se constrói através
+do respeito, da aprendizagem e da transformação consciente.
+</p>
+
+</div>
+
+</section>
+
+<!-- MISSAO E VISAO -->
+
+<section class="missao-visao" id="missao">
+
+<div class="grelha-dupla">
+
+<article class="cartao">
+
+<h3>A Nossa Missão</h3>
+
+<div class="linha"></div>
+
+<p>
+Promover o desenvolvimento humano integral através
+da partilha de conhecimento, do acompanhamento profissional
+e de experiências que valorizem cada pessoa
+na sua individualidade.
+</p>
+
+</article>
+
+<article class="cartao">
+
+<h3>A Nossa Visão</h3>
+
+<div class="linha"></div>
+
+<p>
+Construir um espaço de referência onde pessoas,
+profissionais e projetos se encontram para promover
+conhecimento, colaboração e desenvolvimento pessoal.
+</p>
+
+</article>
+
+</div>
+
+</section>
+
+<!-- VALORES -->
+
+<section class="valores" id="valores">
+
+<div class="valores-conteudo">
+
+<h2 class="titulo">Os Nossos Valores</h2>
+
+<div class="linha"></div>
+
+<div class="grelha-valores">
+
+<article class="valor">
+
+<div class="valor-numero">01</div>
+
+<h3>Humanização</h3>
+
+<p>
+As pessoas estão no centro de tudo o que fazemos.
+</p>
+
+</article>
+
+<article class="valor">
+
+<div class="valor-numero">02</div>
+
+<h3>Respeito</h3>
+
+<p>
+Valorizamos diferentes percursos,
+experiências e perspetivas.
+</p>
+
+</article>
+
+<article class="valor">
+
+<div class="valor-numero">03</div>
+
+<h3>Conhecimento</h3>
+
+<p>
+Acreditamos na aprendizagem
+e na partilha contínua.
+</p>
+
+</article>
+
+<article class="valor">
+
+<div class="valor-numero">04</div>
+
+<h3>Colaboração</h3>
+
+<p>
+Criamos ligações que aproximam
+pessoas e projetos.
+</p>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROFISSIONAIS -->
+
+<section class="profissionais" id="profissionais">
+
+<div class="profissionais-conteudo">
+
+<h2 class="titulo">
+Os Nossos Profissionais
+</h2>
+
+<div class="linha"></div>
+
+<p class="profissionais-intro">
+O Portal OKAN reúne profissionais com diferentes
+áreas de atuação, disponibilizando serviços
+e experiências orientados para o desenvolvimento humano.
+</p>
+
+<div class="grelha-profissionais">
+
+<article class="profissional">
+
+<img
+src="./pedro-okan.png"
+alt="Pedro Brandão">
+
+<h3>Pedro Brandão</h3>
+
+<p>
+Terapia online e presencial,
+Palestras, Cursos e E-books.
+</p>
+
+</article>
+
+<article class="profissional">
+
+<img
+src="./neuza-okan.png"
+alt="Neuza dos Santos">
+
+<h3>Neuza dos Santos</h3>
+
+<p>
+Psicologia.
+Consultas online e presenciais.
+</p>
+
+</article>
+
+<article class="profissional">
+
+<img
+src="./flavia-okan.png"
+alt="Flávia Nepomuceno">
+
+<h3>Flávia Nepomuceno</h3>
+
+<p>
+Apometria e Cura Quântica.
+Atendimento online e presencial.
+</p>
+
+</article>
+
+</div>
+
+<a href="index.html#profissionais"
+class="botao">
+Conhecer os Profissionais →
+</a>
+
+</div>
+
+</section>
+
+<!-- PARCERIAS -->
+
+<section class="parcerias">
+
+<h2>
+Juntos criamos mais valor.
+</h2>
+
+<p>
+O OKAN valoriza a colaboração com projetos
+e marcas que partilham o compromisso
+com o desenvolvimento humano,
+a criatividade e o impacto positivo.
+</p>
+
+<a href="parcerias.html"
+class="botao">
+Conhecer os nossos parceiros →
+</a>
+
+</section>
+
+<!-- FRASE FINAL -->
+
+<section class="frase-final">
+
+<blockquote>
+“Promover Mudança. Desenvolver Pessoas.
+Transformar Vidas.”
+</blockquote>
+
+</section>
+
+</main>
+
+<!-- RODAPE -->
+
+<footer>
+
+<div class="footer">
+
+<div>
+
+<div class="footer-logo">
+OKAN
+</div>
+
+<p>
+Desenvolvimento Humano Integral
+</p>
+
+</div>
+
+<p class="footer-frase">
+Mais do que serviços, pessoas.
+</p>
+
+</div>
+
+<small>
+© 2026 OKAN - Desenvolvimento Humano Integral.
+Todos os direitos reservados.
+</small>
+
+</footer>
+
+</body>
+</html>
