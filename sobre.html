@@ -513,7 +513,148 @@ footer small{
     gap:12px;
   }
 }
+/* VALORES OKAN */
 
+.valores-okan{
+  padding:75px 5%;
+  background:var(--creme);
+}
+
+.valores-container{
+  max-width:1150px;
+  margin:auto;
+}
+
+.valores-intro{
+  max-width:700px;
+  margin:0 auto 40px;
+  text-align:center;
+  color:var(--cinza);
+  font-size:16px;
+}
+
+.grelha-valores-okan{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.valor-okan{
+  background:var(--branco);
+  border:1px solid rgba(200,165,101,.38);
+  border-radius:18px;
+  padding:30px 24px;
+  text-align:center;
+  box-shadow:0 8px 25px rgba(7,63,59,.05);
+}
+
+.valor-num{
+  width:52px;
+  height:52px;
+  border:1px solid var(--ouro);
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:0 auto 20px;
+  color:var(--ouro);
+  font:normal 21px Georgia,serif;
+}
+
+.valor-okan h3{
+  font:normal 23px Georgia,serif;
+  color:var(--verde);
+  margin-bottom:12px;
+}
+
+.valor-okan p{
+  color:var(--cinza);
+  font-size:14px;
+  line-height:1.7;
+}
+
+/* CENTRAR O ULTIMO VALOR */
+
+.valor-okan:last-child{
+  grid-column:2;
+}
+
+/* RESPONSABILIDADE SOCIAL */
+
+.responsabilidade-social{
+  background:var(--branco);
+  padding:80px 5%;
+}
+
+.responsabilidade-container{
+  max-width:900px;
+  margin:auto;
+  text-align:center;
+}
+
+.responsabilidade-destaque{
+  color:var(--verde);
+  font:italic 21px Georgia,serif;
+  margin:0 auto 35px;
+  max-width:750px;
+}
+
+.responsabilidade-texto{
+  text-align:left;
+  margin-bottom:35px;
+}
+
+.responsabilidade-texto p{
+  color:var(--cinza);
+  font-size:15px;
+  line-height:1.85;
+  margin-bottom:18px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+  .grelha-valores-okan{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .valor-okan:last-child{
+    grid-column:1 / -1;
+    max-width:450px;
+    width:100%;
+    justify-self:center;
+  }
+}
+
+@media(max-width:600px){
+
+  .valores-okan{
+    padding:50px 18px;
+  }
+
+  .grelha-valores-okan{
+    grid-template-columns:1fr;
+    gap:16px;
+  }
+
+  .valor-okan:last-child{
+    grid-column:auto;
+    max-width:none;
+  }
+
+  .responsabilidade-social{
+    padding:55px 20px;
+  }
+
+  .responsabilidade-destaque{
+    font-size:18px;
+  }
+
+  .responsabilidade-texto p{
+    font-size:14px;
+  }
+}
 </style>
 </head>
 
@@ -536,8 +677,8 @@ class="logo-menu">
 
 <a href="index.html">Início</a>
 <a href="#quem-somos">Nosso Compromisso</a>
-<a href="#missao">Nossos Valores</a>
-<a href="#valores">Responsabilidade Social e Parcerias</a>
+<a href="#valores-okan">Nossos Valores</a>
+<a href="#responsabilidade-social">Responsabilidade Social e Parcerias</a>
 <a href="#profissionais">Profissionais</a>
 
 <a href="index.html" class="voltar">
@@ -601,52 +742,151 @@ OKAN - Transformar de Dentro para Fora.
 
 <!-- MISSAO E VISAO -->
 
-<section class="missao-visao" id="missao">
+<!-- NOSSOS VALORES -->
 
-<div class="grelha-dupla">
+<section class="valores-okan" id="valores-okan">
 
-<article class="cartao">
+  <div class="valores-container">
 
-<h3>Nossos Valores</h3>
+    <h2 class="titulo">Nossos Valores</h2>
 
-<div class="linha"></div>
+    <div class="linha"></div>
 
-<p>
-Respeito pela Individualidade.
-Reconhecemos que cada pessoa possui uma história, um percurso e uma forma única de compreender a vida.
-Responsabilidade Pessoal.
-Incentivamos a consciência de que somos participantes ativos na construção do nosso presente e do nosso futuro.
-Integridade.
-Atuamos com ética, honestidade e transparência em todas as nossas relações.
-Empatia e Acolhimento.
-Criamos um espaço seguro onde cada pessoa pode expressar-se livremente, sem julgamentos.
-Aprendizagem Contínua.
-Valorizamos o conhecimento, a reflexão e o desenvolvimento permanente.
-Humanismo.
-Colocamos a dignidade, o bem-estar e o crescimento do ser humano no centro de tudo o que fazemos.
-Transformação Consciente.
-Acreditamos que as mudanças mais duradouras acontecem através da compreensão, da consciência e da ação alinhada.
-</p>
+    <p class="valores-intro">
+      Princípios que orientam a nossa forma de estar,
+      acompanhar e desenvolver pessoas.
+    </p>
 
-</article>
+    <div class="grelha-valores-okan">
 
-<article class="cartao">
+      <article class="valor-okan">
+        <span class="valor-num">01</span>
+        <h3>Respeito pela Individualidade</h3>
+        <p>
+          Reconhecemos que cada pessoa possui uma história,
+          um percurso e uma forma única de compreender a vida.
+        </p>
+      </article>
 
-<h3>Responsabilidade Social e Parcerias</h3>
+      <article class="valor-okan">
+        <span class="valor-num">02</span>
+        <h3>Responsabilidade Pessoal</h3>
+        <p>
+          Incentivamos a consciência de que somos participantes
+          ativos na construção do nosso presente e do nosso futuro.
+        </p>
+      </article>
 
-<div class="linha"></div>
+      <article class="valor-okan">
+        <span class="valor-num">03</span>
+        <h3>Integridade</h3>
+        <p>
+          Atuamos com ética, honestidade e transparência
+          em todas as nossas relações.
+        </p>
+      </article>
 
-<p>
-Na OKAN acreditamos que o bem-estar individual contribui para uma sociedade mais saudável, consciente e equilibrada.
-Por essa razão, procuramos desenvolver parcerias com empresas, associações, instituições e projetos comunitários que partilhem o compromisso com o desenvolvimento humano e o bem-estar das pessoas.
-Através destas parcerias promovemos ações de sensibilização, palestras, workshops, programas de desenvolvimento pessoal e iniciativas de apoio emocional, contribuindo para ambientes mais saudáveis, produtivos e humanizados.
-Acreditamos que o crescimento individual e o impacto social caminham lado a lado. Quando investimos nas pessoas, fortalecemos famílias, equipas, organizações e comunidades.
-A nossa visão vai além da intervenção individual. Queremos contribuir ativamente para uma cultura baseada na consciência, na responsabilidade, no respeito e no desenvolvimento do potencial humano.
-</p>
+      <article class="valor-okan">
+        <span class="valor-num">04</span>
+        <h3>Empatia e Acolhimento</h3>
+        <p>
+          Criamos um espaço seguro onde cada pessoa pode
+          expressar-se livremente, sem julgamentos.
+        </p>
+      </article>
 
-</article>
+      <article class="valor-okan">
+        <span class="valor-num">05</span>
+        <h3>Aprendizagem Contínua</h3>
+        <p>
+          Valorizamos o conhecimento, a reflexão
+          e o desenvolvimento permanente.
+        </p>
+      </article>
 
-</div>
+      <article class="valor-okan">
+        <span class="valor-num">06</span>
+        <h3>Humanismo</h3>
+        <p>
+          Colocamos a dignidade, o bem-estar e o crescimento
+          do ser humano no centro de tudo o que fazemos.
+        </p>
+      </article>
+
+      <article class="valor-okan">
+        <span class="valor-num">07</span>
+        <h3>Transformação Consciente</h3>
+        <p>
+          Acreditamos que as mudanças mais duradouras acontecem
+          através da compreensão, da consciência e da ação alinhada.
+        </p>
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- RESPONSABILIDADE SOCIAL -->
+
+<section class="responsabilidade-social"
+         id="responsabilidade-social">
+
+  <div class="responsabilidade-container">
+
+    <h2 class="titulo">
+      Responsabilidade Social e Parcerias
+    </h2>
+
+    <div class="linha"></div>
+
+    <p class="responsabilidade-destaque">
+      O desenvolvimento humano também se constrói
+      através da colaboração e do compromisso com a comunidade.
+    </p>
+
+    <div class="responsabilidade-texto">
+
+      <p>
+        Na OKAN acreditamos que o bem-estar individual contribui
+        para uma sociedade mais saudável, consciente e equilibrada.
+      </p>
+
+      <p>
+        Por essa razão, procuramos desenvolver parcerias com empresas,
+        associações, instituições e projetos comunitários que partilhem
+        o compromisso com o desenvolvimento humano e o bem-estar das pessoas.
+      </p>
+
+      <p>
+        Através destas parcerias promovemos ações de sensibilização,
+        palestras, workshops, programas de desenvolvimento pessoal
+        e iniciativas de apoio emocional, contribuindo para ambientes
+        mais saudáveis, produtivos e humanizados.
+      </p>
+
+      <p>
+        Acreditamos que o crescimento individual e o impacto social
+        caminham lado a lado. Quando investimos nas pessoas,
+        fortalecemos famílias, equipas, organizações e comunidades.
+      </p>
+
+      <p>
+        A nossa visão vai além da intervenção individual.
+        Queremos contribuir ativamente para uma cultura baseada
+        na consciência, na responsabilidade, no respeito
+        e no desenvolvimento do potencial humano.
+      </p>
+
+    </div>
+
+    <a href="parcerias.html" class="botao">
+      Conhecer os nossos parceiros →
+    </a>
+
+  </div>
 
 </section>
 
