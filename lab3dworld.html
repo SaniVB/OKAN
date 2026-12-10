@@ -1,1 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Lab3DWorld | Parceiro OKAN</title>
+
+<style>
+:root{
+  --verde:#073f3b;
+  --ouro:#c8a565;
+  --creme:#f8f4e9;
+  --branco:#fffdf7;
+  --cinza:#62736f;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--creme);
+  color:var(--verde);
+  line-height:1.6;
+}
+
+/* CABEÇALHO */
+
+header{
+  background:var(--branco);
+  border-bottom:1px solid var(--ouro);
+  padding:14px 5%;
+}
+
+.nav{
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo-okan{
+  width:120px;
+  height:auto;
+  display:block;
+}
+
+.voltar{
+  color:var(--verde);
+  text-decoration:none;
+  border:1px solid var(--ouro);
+  border-radius:30px;
+  padding:11px 20px;
+  font-size:12px;
+  letter-spacing:1px;
+}
+
+/* CONTEÚDO */
+
+main{
+  max-width:1050px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+.parceiro{
+  background:var(--branco);
+  border:1px solid rgba(200,165,101,.45);
+  border-radius:22px;
+  padding:45px 35px;
+  text-align:center;
+  box-shadow:0 12px 30px rgba(7,63,59,.07);
+}
+
+.logo-parceiro{
+  display:block;
+  width:270px;
+  max-width:100%;
+  height:auto;
+  margin:0 auto 25px;
+  border-radius:15px;
+}
+
+h1{
+  font:normal 46px Georgia,serif;
+  margin:10px 0;
+}
+
+.assinatura{
+  color:#a8854d;
+  font:italic 22px Georgia,serif;
+}
+
+.linha{
+  width:60px;
+  height:2px;
+  background:var(--ouro);
+  margin:25px auto;
+}
+
+.descricao{
+  max-width:650px;
+  margin:0 auto 30px;
+  color:var(--cinza);
+  font-size:16px;
+  line-height:1.8;
+}
+
+/* BOTÕES */
+
+.botoes{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.botao{
+  display:inline-block;
+  background:var(--verde);
+  color:white;
+  padding:14px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  text-transform:uppercase;
+  font-size:11px;
+  letter-spacing:1.2px;
+  transition:.25s;
+}
+
+.botao:hover{
+  background:var(--ouro);
+  color:var(--verde);
+}
+
+.botao-secundario{
+  background:transparent;
+  color:var(--verde);
+  border:1px solid var(--ouro);
+}
+
+/* RODAPÉ */
+
+footer{
+  background:var(--verde);
+  color:white;
+  text-align:center;
+  padding:20px;
+  font-size:12px;
+}
+
+/* TELEMÓVEL */
+
+@media(max-width:600px){
+
+  .nav{
+    flex-direction:column;
+  }
+
+  main{
+    padding:30px 15px;
+  }
+
+  .parceiro{
+    padding:30px 18px;
+  }
+
+  h1{
+    font-size:35px;
+  }
+
+  .logo-parceiro{
+    width:210px;
+  }
+
+  .botoes{
+    flex-direction:column;
+  }
+
+  .botao{
+    width:100%;
+    text-align:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+
+    <a href="index.html">
+      <img src="./logo-okan.png"
+           class="logo-okan"
+           alt="OKAN - Desenvolvimento Humano Integral">
+    </a>
+
+    <a href="parcerias.html" class="voltar">
+      Voltar às Parcerias
+    </a>
+
+  </div>
+</header>
+
+<main>
+
+  <section class="parceiro">
+
+    <img src="./lab3dworld.png"
+         class="logo-parceiro"
+         alt="Lab3DWorld">
+
+    <h1>Lab3DWorld</h1>
+
+    <p class="assinatura">
+      Pense. Crie. Imprima.
+    </p>
+
+    <div class="linha"></div>
+
+    <p class="descricao">
+      A Lab3DWorld dedica-se à impressão 3D,
+      transformando ideias em objetos através
+      da criatividade, tecnologia e produção digital.
+    </p>
+
+    <div class="botoes">
+
+      <a href="https://wa.me/351961635084?text=Ol%C3%A1%21%20Encontrei%20a%20Lab3DWorld%20atrav%C3%A9s%20do%20Portal%20OKAN%20e%20gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es."
+         class="botao"
+         target="_blank"
+         rel="noopener noreferrer">
+        Contactar pelo WhatsApp
+      </a>
+
+      <a href="https://www.instagram.com/lab3d_world/"
+         class="botao botao-secundario"
+         target="_blank"
+         rel="noopener noreferrer">
+        Instagram
+      </a>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  © 2026 OKAN - Desenvolvimento Humano Integral.
+</footer>
+
+</body>
+</html>
