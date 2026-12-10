@@ -438,9 +438,70 @@ footer small{
     font-size:11px;
   }
 }
+/* RODAPÉ PADRÃO OKAN */
 
-</style>
-</head>
+footer{
+  background:linear-gradient(
+    135deg,
+    #052f2c,
+    #073f3b
+  );
+  border-top:4px solid #c8a565;
+  color:white;
+  padding:45px 6% 25px;
+}
+
+.footer{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+}
+
+.footer-logo{
+  width:150px;
+  height:auto;
+  filter:brightness(0) invert(1);
+  opacity:.92;
+}
+
+.footer-frase{
+  font:italic 18px Georgia,serif;
+  color:#e1ca92;
+}
+
+footer small{
+  display:block;
+  margin-top:35px;
+  text-align:center;
+  color:rgba(255,255,255,.65);
+  font-size:11px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:700px){
+
+  .footer{
+    flex-direction:column;
+    text-align:center;
+    gap:15px;
+  }
+
+  .footer-logo{
+    width:125px;
+  }
+
+  .footer-frase{
+    font-size:16px;
+  }
+
+  footer{
+    padding:35px 20px 20px;
+  }
+}
 </style>
 </head>
 
@@ -569,24 +630,27 @@ Saber mais →
 
   </div>
 </section>
-<footer class="rodape-okan">
+<footer>
 
-  <div class="rodape-conteudo">
+  <div class="footer">
 
-    <div class="rodape-identidade">
-      <div class="rodape-nome">OKAN</div>
-      <p>Desenvolvimento Humano Integral</p>
-    </div>
+    <a href="index.html">
+      <img
+        src="./logo-okan.png"
+        alt="OKAN"
+        class="footer-logo">
+    </a>
 
-    <div class="rodape-mensagem">
-      <em>Mais do que serviços, pessoas.</em>
-    </div>
+    <p class="footer-frase">
+      Mais do que serviços, pessoas.
+    </p>
 
   </div>
 
-  <div class="rodape-direitos">
-    © 2026 OKAN. Todos os direitos reservados.
-  </div>
+  <small>
+    © 2026 OKAN - Desenvolvimento Humano Integral.
+    Todos os direitos reservados.
+  </small>
 
 </footer>
 
