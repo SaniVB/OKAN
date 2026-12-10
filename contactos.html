@@ -1,1 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
 
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contactos | OKAN</title>
+
+<style>
+
+:root{
+  --verde:#073f3b;
+  --verde-escuro:#052f2c;
+  --ouro:#c8a565;
+  --creme:#f8f4e9;
+  --branco:#fffdf7;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--creme);
+  color:var(--verde);
+}
+
+/* CABEÇALHO */
+
+header{
+  background:var(--branco);
+  border-bottom:1px solid var(--ouro);
+  padding:15px 5%;
+}
+
+.nav{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  width:120px;
+}
+
+.voltar{
+  text-decoration:none;
+  color:var(--verde);
+  border:1px solid var(--ouro);
+  border-radius:30px;
+  padding:12px 22px;
+  font-size:12px;
+  letter-spacing:1px;
+}
+
+/* CONTEÚDO */
+
+main{
+  max-width:1100px;
+  margin:auto;
+  padding:55px 20px 65px;
+}
+
+.titulo{
+  text-align:center;
+  font:normal 42px Georgia,serif;
+  margin-bottom:10px;
+}
+
+.subtitulo{
+  text-align:center;
+  color:#60736f;
+  font-size:16px;
+}
+
+.linha{
+  width:60px;
+  height:2px;
+  background:var(--ouro);
+  margin:22px auto 40px;
+}
+
+/* CARTÕES */
+
+.grelha{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+  margin-bottom:35px;
+}
+
+.cartao{
+  background:var(--branco);
+  border:1px solid rgba(200,165,101,.45);
+  border-radius:18px;
+  padding:35px;
+  text-align:center;
+}
+
+.cartao h2{
+  font:normal 28px Georgia,serif;
+  margin-bottom:20px;
+}
+
+.cartao p{
+  color:#60736f;
+  line-height:1.8;
+}
+
+/* BOTÕES */
+
+.botao{
+  display:inline-block;
+  background:var(--verde);
+  color:white;
+  text-decoration:none;
+  padding:14px 25px;
+  border-radius:30px;
+  font-size:12px;
+  margin-top:15px;
+}
+
+.botao:hover{
+  background:var(--ouro);
+  color:var(--verde);
+}
+
+/* MAPA */
+
+.mapa{
+  background:var(--branco);
+  border:1px solid var(--ouro);
+  border-radius:18px;
+  overflow:hidden;
+}
+
+.mapa iframe{
+  display:block;
+  width:100%;
+  height:380px;
+  border:0;
+}
+
+/* RODAPÉ */
+
+footer{
+  width:100%;
+  background:linear-gradient(
+    135deg,
+    var(--verde-escuro),
+    var(--verde)
+  );
+  border-top:4px solid var(--ouro);
+  color:white;
+  padding:30px 6% 20px;
+}
+
+.footer{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+}
+
+.footer-logo{
+  width:130px;
+  filter:brightness(0) invert(1);
+}
+
+.footer-frase{
+  font:italic 17px Georgia,serif;
+  color:#e1ca92;
+}
+
+footer small{
+  display:block;
+  text-align:center;
+  margin-top:20px;
+  color:rgba(255,255,255,.7);
+  font-size:11px;
+}
+
+/* TELEMÓVEL */
+
+@media(max-width:700px){
+
+  .nav{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .grelha{
+    grid-template-columns:1fr;
+  }
+
+  .titulo{
+    font-size:34px;
+  }
+
+  .mapa iframe{
+    height:300px;
+  }
+
+  .footer{
+    flex-direction:column;
+    text-align:center;
+    gap:12px;
+  }
+
+  .footer-logo{
+    width:120px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="nav">
+
+<a href="index.html">
+<img src="./logo-okan.png"
+     class="logo"
+     alt="OKAN">
+</a>
+
+<a href="index.html" class="voltar">
+VOLTAR AO PORTAL
+</a>
+
+</div>
+
+</header>
+
+<main>
+
+<h1 class="titulo">Contactos</h1>
+
+<p class="subtitulo">
+Estamos mais perto de si.
+</p>
+
+<div class="linha"></div>
+
+<div class="grelha">
+
+<div class="cartao">
+
+<h2>Onde Estamos</h2>
+
+<p>
+Praçeta São Carlos, 5<br>
+Caneças, Portugal
+</p>
+
+<a
+href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7eta%20S%C3%A3o%20Carlos%205%20Cane%C3%A7as"
+target="_blank"
+rel="noopener noreferrer"
+class="botao">
+
+VER LOCALIZAÇÃO
+
+</a>
+
+</div>
+
+<div class="cartao">
+
+<h2>Entre em Contacto</h2>
+
+<p>
+Para informações ou esclarecimentos,
+entre em contacto connosco através do WhatsApp.
+</p>
+
+<a
+href="https://wa.me/351918551262?text=Ol%C3%A1%21%20Gostaria%20de%20obter%20informa%C3%A7%C3%B5es%20sobre%20a%20OKAN."
+target="_blank"
+rel="noopener noreferrer"
+class="botao">
+
+CONTACTAR PELO WHATSAPP
+
+</a>
+
+</div>
+
+</div>
+
+<div class="mapa">
+
+<iframe
+title="Localização OKAN em Caneças"
+src="https://www.google.com/maps?q=Pra%C3%A7eta%20S%C3%A3o%20Carlos%205%20Cane%C3%A7as&output=embed"
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+</div>
+
+</main>
+
+<footer>
+
+<div class="footer">
+
+<a href="index.html">
+<img
+src="./logo-okan.png"
+alt="OKAN"
+class="footer-logo">
+</a>
+
+<p class="footer-frase">
+Promover Mudança. Desenvolver Pessoas. Transformar Vidas.
+</p>
+
+</div>
+
+<small>
+© 2026 OKAN - Desenvolvimento Humano Integral.
+Todos os direitos reservados.
+</small>
+
+</footer>
+
+</body>
+</html>
