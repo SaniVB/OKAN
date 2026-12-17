@@ -87,12 +87,24 @@ header{background:rgba(255,253,247,.97);border-bottom:1px solid #dfc996;position
 .card{background:var(--branco);border:1px solid rgba(200,165,101,.4);border-radius:18px;padding:12px;display:flex;flex-direction:column;min-height:480px;box-shadow:0 8px 22px rgba(7,63,59,.06);transition:.25s}
 .card:hover{transform:translateY(-5px);box-shadow:0 15px 30px rgba(7,63,59,.13)}
 
-.foto{height:195px;border-radius:13px;background:linear-gradient(135deg,#eee3cb,#dbe2d8);display:flex;align-items:center;justify-content:center;text-align:center;font:18px Georgia,serif;color:var(--verde);padding:20px}
- .foto img{
+.foto{
+  height:210px;
+  border-radius:13px;
+  background:linear-gradient(135deg,#eee3cb,#dbe2d8);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  font:18px Georgia,serif;
+  color:var(--verde);
+  padding:8px;
+}
+
+.foto img{
   width:100%;
   height:100%;
-  object-fit:cover;
-  object-position:center 30%;
+  object-fit:contain;
+  object-position:center center;
   display:block;
   border-radius:13px;
 }
