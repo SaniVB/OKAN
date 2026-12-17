@@ -749,6 +749,31 @@ footer small{
   font-family:Georgia,serif;
   font-size:12px;
 }
+  /* ALINHAMENTO DOS BOTÕES - COMPUTADOR */
+
+@media (min-width:701px){
+
+  .acoes{
+    display:flex;
+    flex-direction:row;
+    flex-wrap:nowrap;
+    justify-content:flex-start;
+    align-items:center;
+    gap:14px;
+  }
+
+  .acoes .botao{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:auto;
+    max-width:none;
+    flex:0 0 auto;
+    margin:0;
+    text-align:center;
+  }
+
+}
 </style>
 </head>
 
